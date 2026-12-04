@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Python capstone project.",
+    "category": "Study",
+    "priority": "High",
+    "status": "Completed",
+    "created_date": "2026-11-23",
+    "due_date": "2026-11-26",
+    "completed_date": "2026-11-23",
+    "est_hours": 1.0
+  },
+  {
+    "id": 2,
+    "title": "Web dev capstone project.",
+    "category": "Study",
+    "priority": "High",
+    "status": "Pending",
+    "created_date": "2026-11-23",
+    "due_date": "2026-11-28",
+    "completed_date": null,
+    "est_hours": 1.0
+  }
+]
